@@ -164,7 +164,8 @@ The project includes example screenshots showing:
 - **Use Cases**: CPU L1/L2 caches, database query caching, web caching
 
 ## Deployment Link
-https://pav1116.github.io/lru-cache-visualizer/?utm_source=chatgpt.com
+- [LRU Cache Visualizer – Live Application](https://pav1116.github.io/lru-cache-visualizer/?utm_source=chatgpt.com)
+
 
 ## 📄 License
 
